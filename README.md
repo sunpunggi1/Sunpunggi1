@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-**선풍기1 (Hyungyu Choi)**
+**sunpunggi1**
 Independent Researcher · Undergraduate Student
 
 I am an independent researcher and incoming undergraduate student (2027). I work on formal verification and AI model auditing, focusing on evidence that can be checked, not just claimed.
@@ -42,4 +42,3 @@ Lean 4 · Python · Jupyter Notebook · GitHub
 - Email: sunpunggi1@gmail.com
 - ORCID: https://orcid.org/0009-0003-8621-9870
 - GitHub: https://github.com/sunpunggi1
-- LinkedIn: https://www.linkedin.com/in/hyungyu-choi-024b51426
